@@ -1,8 +1,8 @@
 // Variables
 let name = "Rivaldi";
 let age = 27;
-age = 28;
-name = "mulqi";
+let address ="pangandaran";
+let numberPhone ="089661959105";
 // Data types
 const isDeveloper = true;
 
